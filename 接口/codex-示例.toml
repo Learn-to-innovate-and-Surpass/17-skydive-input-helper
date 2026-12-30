@@ -1,0 +1,4 @@
+# 示例路径，请按本机实际构建目录填写。
+[mcp_servers.input_deck_local]
+command = "C:\\Projects\\Skydive\\接口\\InputDeck-api.exe"
+args = ["--mcp"]

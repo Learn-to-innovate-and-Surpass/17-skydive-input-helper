@@ -1,0 +1,30 @@
+# Build products and local test output
+/验证/
+/归档/
+*.exe
+*.dll
+*.pdb
+*.zip
+*.7z
+*.log
+*.dmp
+/源码/input.ico
+/接口/*.local.*
+# Private settings and editor caches
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.p12
+*.user
+*.suo
+.vs/
+.vscode/
+.idea/
+.codex/
+.venv/
+__pycache__/
+*.pyc
+Thumbs.db
+.DS_Store

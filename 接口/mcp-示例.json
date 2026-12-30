@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "input-deck-local": {
+      "command": "C:\\Projects\\Skydive\\接口\\InputDeck-api.exe",
+      "args": [
+        "--mcp"
+      ]
+    }
+  }
+}
